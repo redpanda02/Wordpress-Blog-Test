@@ -12,7 +12,7 @@ services:
       - ./wordpress_data:/var/www/html
 
   db:
-    image: mysql:8.0
+    image: mysql:latest
     environment:
       MYSQL_DATABASE: wordpress
       MYSQL_USER: wordpress
